@@ -2,7 +2,6 @@
 
 Notebooks for the **Introduction to Deep Generative Models** course (CY Tech, ING3, 2026–2027), taught by Arthur Satouf.
 
-**Group:** Adem Jerbi, [Nom Prénom]
 
 ## Contents
 
